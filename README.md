@@ -1,8 +1,8 @@
-# SpectraForge
+# make-a7c2-great-again
 
-SpectraForge 是为索尼 α7C II（ILCE-7CM2）开发的机内视频扩展，当前基于索尼固件 **2.01**。V10 的目标是让同一台相机在广角、细节和慢动作之间有更多选择。
+这是为索尼 α7C II（A7C2，型号 ILCE-7CM2）开发的机内视频扩展，当前基于索尼固件 **2.01**。V10 的目标是让同一台相机在广角、细节和慢动作之间有更多选择。
 
-SpectraForge extends the video modes of the Sony α7C II (ILCE-7CM2) on firmware **2.01**. V10 includes full-frame 4K60 from a 3.5K readout, oversampled HD, 3:2 Open Gate, 5.8K oversampling to 4K50, and 3.2K recording at 100p.
+This project extends the video modes of the Sony α7C II (A7C2, model ILCE-7CM2) on firmware **2.01**. V10 includes full-frame 4K60 from a 3.5K readout, oversampled HD, 3:2 Open Gate, 5.8K oversampling to 4K50, and 3.2K recording at 100p.
 
 ## 视频模式 / Video modes
 
