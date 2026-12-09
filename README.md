@@ -1,26 +1,52 @@
-# make-a7c2-great-again
+<h1 align="center">make-a7c2-great-again</h1>
 
-这是为索尼 α7C II（A7C2，型号 ILCE-7CM2）开发的机内视频扩展，当前基于索尼固件 **2.01**。V10 的目标是让同一台相机在广角、细节和慢动作之间有更多选择。
+<p align="center">
+  <strong>索尼 α7C II 机内视频扩展</strong><br>
+  Full-frame 4K60 · 5.8K oversampling to 4K50 · 3.2K at 100p
+</p>
 
-This project extends the video modes of the Sony α7C II (A7C2, model ILCE-7CM2) on firmware **2.01**. V10 includes full-frame 4K60 from a 3.5K readout, oversampled HD, 3:2 Open Gate, 5.8K oversampling to 4K50, and 3.2K recording at 100p.
+<p align="center">
+  ILCE-7CM2 · Sony firmware 2.01 · V10 开发预览<br>
+  <a href="https://github.com/nanguoopxiao">@nanguoopxiao</a> · <a href="#english-overview">English</a>
+</p>
 
-## 视频模式 / Video modes
+## 两种 4K，怎么选？
 
-| 制式 / System | 模式 / Mode | 机内记录 / Recorded output |
-| --- | --- | --- |
-| NTSC | 全幅视角 4K60，3.5K 读出后上采样 | 3840 × 2160 · 59.94p |
-| NTSC | 全幅 1080p60，3.5K 超采样 | 1920 × 1080 · 59.94p |
-| NTSC | 全幅 H.265 4K30 | 3840 × 2160 · 29.97p |
-| NTSC | 3.5K Open Gate，3:2 构图 | 3456 × 2304 · 59.94p |
-| PAL | 5.8K 超采 4K50，5760 × 3240 源读出 | 3840 × 2160 · 50p |
-| PAL | 3.2K100p 慢动作 | 3168 × 1782 · 100p |
+想把广角镜头两侧的景物都留在画面里，用 **全幅视角 4K60**。想拍清商品标签上的小字，可以选 **5.8K 超采 4K50**。两种模式都在机内录成 UHD 4K。
 
-全幅视角 4K60 适合需要保留广角的镜头。5.8K 超采 4K50 的视角稍窄，但在开发机的同机位对照中，等比例画面里的细小文字更容易分辨。3.2K100p 素材放在 25p 时间线上可以四倍慢放。
+```mermaid
+flowchart LR
+    accTitle: 全幅 4K60 和 5.8K 超采 4K50
+    accDescr: 全幅 3.5K 读出上采样至 4K 59.94p，5.8K 读出超采样至 4K 50p。
+    wide["全幅视角 · 3.5K 读出"] -->|"上采样 · 59.94p"| uhd["机内 4K UHD<br/>3840 × 2160"]
+    detail["5.8K 读出 · 5760 × 3240"] -->|"超采样 · 50p"| uhd
+```
 
-## 开发进展 / Project status
+**同机位实拍**　2026 年 11 月 20 日，我们用相同焦距、对焦和曝光拍了同一块电池。全幅 4K60 拍进了更多周边景物。把两段素材里的标签对齐到相同大小，5.8K 超采画面上小字的笔画更容易看清一些。
 
-截至 2026 年 12 月 9 日，开发机已录得 3456 × 2304 的 59.94p Open Gate 视频和 3168 × 1782 的 100p 素材。最近一轮 V10 实测确认了冷启动后六个菜单项正常加载、从普通 HD50 首次进入并退出 5.8K50，以及 3.2K100p 模式关机重开后回到 HD50。
+## 六种机内模式 / Recording modes
 
-面向用户的安装工具仍在开发中。计划由机主自行获取索尼官方 2.01 固件，在自己的电脑上生成更新包。
+| 制式 / System | 拍摄模式 / Mode | 机内文件 / Recorded file |
+| :--- | :--- | :--- |
+| NTSC | **全幅视角 4K60** · 3.5K 读出后上采样 | 3840 × 2160 · 59.94p |
+| NTSC | **全幅 1080p60** · 3.5K 超采样输出 HD | 1920 × 1080 · 59.94p |
+| NTSC | **全幅 H.265 4K30** | 3840 × 2160 · 29.97p |
+| NTSC | **3:2 Open Gate** · 为后期横裁或竖裁保留画面高度 | 3456 × 2304 · 59.94p |
+| PAL | **5.8K 超采 4K50** · 从 5760 × 3240 缩到 UHD | 3840 × 2160 · 50p |
+| PAL | **3.2K100p** · 实拍 1 秒，按 25p 可慢放 4 秒 | 3168 × 1782 · 100p |
 
-**Development preview, 9 December 2026.** Open Gate at 59.94p and 3.2K at 100p have been recorded on the development camera. A public installer is in development. The intended workflow is to build the update locally using the owner's copy of Sony's official 2.01 firmware.
+## 开发机实拍与验证
+
+- **2026-12-03 · Open Gate**　两段 3:2、59.94p 的 H.265 4:2:2 10-bit 素材均已逐帧解码，并在机内回放。
+- **2026-12-08 · 3.2K100p**　七段短片共 3,312 帧，全部解码完成。其中一段 280 Mbps 的 H.265 4:2:2 10-bit 素材也在机内回放通过。
+- **2026-12-09 · V10 冷启动**　六项菜单全部加载。从普通 HD50 首次进入 5.8K50，再退出回到 HD50。另在 3.2K100p 下关机重开，机身按预期回到 HD50。
+
+**安装进度**　面向机主的构建工具仍在开发中。计划由使用者自行下载索尼官方 2.01 固件，在自己的电脑上生成更新包。
+
+<a name="english-overview"></a>
+
+## English
+
+This project adds six in-camera video modes to the Sony α7C II (A7C2). Full-frame 4K60 keeps the wide field of view by upscaling a 3.5K readout. The 5.8K mode records a tighter UHD frame at 50p. In a matched shot of a battery label, its fine print was slightly easier to read at the same image scale.
+
+For reframing, 3:2 Open Gate records 3456 × 2304 at 59.94p. For slow motion, the 3.2K mode captures 100 frames per second. One second of action plays for four seconds on a 25p timeline. Both formats have been recorded and played back on the development camera. A public build tool is in development so owners can generate an update on their own computer using Sony’s official 2.01 firmware.
