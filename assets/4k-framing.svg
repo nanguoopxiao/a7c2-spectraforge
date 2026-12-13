@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="446" viewBox="0 0 1200 446" role="img" aria-labelledby="title desc">
+<title id="title">Two UHD recordings, different framing</title>
+<desc id="desc">A schematic of the same battery label shot from one position. Its measured linear size near three seconds was 1.159 times as large in the oversampled 50p recording as in the full-frame 59.94p recording. This is not an image sample.</desc>
+<defs>
+ <pattern id="ticks" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#7a8a94" stroke-opacity=".29" stroke-width="1.5"/></pattern>
+ <clipPath id="bounds"><rect x="-256" y="-144" width="512" height="288" rx="6"/></clipPath>
+ <g id="view">
+  <rect x="-290" y="-160" width="580" height="320" fill="#222b32"/>
+  <rect x="-288" y="-160" width="576" height="320" fill="url(#ticks)"/>
+  <g stroke="#a0b7c4" stroke-width="2" opacity=".52">
+   <path d="M-232-70V70m464-140V70M-202 44h25m349 0h25M-206-45h27m359 0h27"/>
+  </g>
+  <g fill="#b8c9d2"><circle cx="-232" r="5"/><circle cx="232" r="5"/></g>
+  <rect x="-130" y="-66" width="260" height="132" rx="14" fill="#11181d" stroke="#87939b" stroke-width="2"/>
+  <rect x="-115" y="-52" width="29" height="104" rx="5" fill="#333e46"/>
+  <g fill="#12181d"><rect x="-109" y="-42" width="17" height="6"/><rect x="-109" y="-30" width="17" height="6"/><rect x="-109" y="-18" width="17" height="6"/></g>
+  <rect x="-70" y="-48" width="180" height="96" rx="5" fill="#26313b" stroke="#71838f"/>
+  <path fill="#b1bdc8" d="M-54-32H20v10H-54zM-54-8H95v4H-54zM-54 4H83v4H-54zM-54 16H45v4H-54zM-54 28H1v4H-54z"/>
+  <path d="M80-27h14m-7-7v14M57-27h14" fill="none" stroke="#b1bdc8" stroke-width="3"/>
+  <path d="M-130 80v14m260-14v14M-130 88h260" stroke="currentColor" stroke-width="2"/>
+ </g>
+</defs>
+<rect width="1200" height="446" rx="18" fill="#14181d"/>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="600" text-anchor="middle">
+ <text x="304" y="51" fill="#82e5cb">Full-frame 4K · 59.94p</text>
+ <text x="896" y="51" fill="#ff9968">5.8K → 4K · 50p</text>
+ <g transform="translate(304 224)" clip-path="url(#bounds)"><use xlink:href="#view" color="#82e5cb"/></g>
+ <g transform="translate(896 224)" clip-path="url(#bounds)"><use xlink:href="#view" transform="scale(1.159294)" color="#ff9968"/></g>
+ <rect x="48" y="80" width="512" height="288" rx="6" fill="none" stroke="#67d2bb" stroke-width="3"/>
+ <rect x="640" y="80" width="512" height="288" rx="6" fill="none" stroke="#ff8847" stroke-width="3"/>
+ <text x="304" y="341" font-size="23" fill="#82e5cb">1.000×</text>
+ <text x="896" y="357" font-size="23" fill="#ffb18c">1.159×</text>
+ <text x="304" y="414" fill="#c1c9d0" font-size="22">3840 × 2160</text>
+ <text x="896" y="414" fill="#c1c9d0" font-size="22">3840 × 2160</text>
+</g>
+</svg>
