@@ -2,9 +2,9 @@
 
 # 在自己的 α7C II 上使用之前
 
-**当前阶段为内部测试，尚无公开安装包。** 下面介绍工具的适用范围、对电脑和机身的影响，以及遇到问题时应该保留什么。已经拿到内测包的朋友，请先看随包说明。
+**v0.1 内测包目前仅通过 QQ 群提供。** 搜索群号 `733421889`，加群后查看群公告，下载前请核对版本和文件名。公测开始后，安装包会上传至 [GitHub Releases](https://github.com/nanguoopxiao/make-a7c2-great-again/releases)。
 
-本项目免费使用，不出售激活码或功能解锁服务。赞助完全自愿。请通过[项目主页](https://github.com/nanguoopxiao/make-a7c2-great-again)和 [Releases](https://github.com/nanguoopxiao/make-a7c2-great-again/releases)核对来源。核心源码暂未公开。
+如需解压口令，请查看群公告。口令只用于解压，无需购买激活码或付费解锁。
 
 ## 先判断是否适合你
 

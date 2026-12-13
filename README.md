@@ -4,13 +4,15 @@
 
 <a id="community"></a>
 
-**加入社群**　中文交流请在 QQ 搜索群号 `733421889`　·　[加入 Discord（国际交流）](https://discord.gg/xV2ZpTyDsh)
+**获取 v0.1 内测包**　目前仅通过 QQ 群提供。请在 QQ 搜索群号 `733421889`，加群后查看群公告。
+
+公测开始后，安装包将上传至 [GitHub Releases](https://github.com/nanguoopxiao/make-a7c2-great-again/releases)。国际交流请[加入 Discord](https://discord.gg/xV2ZpTyDsh)。
 
 [English](README.en.md) · [模式与码率](docs/modes.md) · [内测说明](docs/beta.md) · [开发手记](#notes) · [提交问题](https://github.com/nanguoopxiao/make-a7c2-great-again/issues)
 
 **适用机型**　Sony α7C II（ILCE-7CM2） · 原厂固件 **2.01** · Windows 10 / 11 x64
 
-**当前内测中，暂无公开安装包。** 项目免费使用，核心源码暂未公开。后续下载请认准 [GitHub Releases](https://github.com/nanguoopxiao/make-a7c2-great-again/releases)。
+项目免费使用，核心源码暂未公开。
 
 **v0.1** 首发全幅 4K60、超采 1080p60、H.265 4K30 和 3:2 Open Gate。<br>
 **v0.2** 将保留以上四项，新增 5.8K 超采 4K50 和 3.2K100p。
@@ -39,7 +41,7 @@ v0.2 将提供 **6 种模式、37 个录制档位**。切换到 PAL 后可选下
 
 **5.8K 超采 4K50** 的七档均已分批通过实录验证，长时间录制的稳定性仍待实测。**3.2K100p** 在 25p 时间线上可做四倍慢动作。
 
-> **试用提示**　本项目为非官方扩展，内测版可能出现死机等问题，请阅读[内测说明](docs/beta.md)并自行承担使用风险。
+> **试用提示**　本项目为非官方扩展，使用时可能出现死机等问题，请阅读[内测说明](docs/beta.md)并自行承担使用风险。
 
 [拍摄与选档指南](docs/modes.md) · [实机验证记录](docs/validation.md) · [社群与反馈](docs/beta.md#feedback)
 

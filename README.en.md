@@ -4,11 +4,13 @@
 
 # In-camera video extensions for the Sony α7C II
 
-**Community**　[Join Discord](https://discord.gg/xV2ZpTyDsh) for international discussion or search QQ for group `733421889` to chat in Chinese.
+**Get the v0.1 private beta** · The installer is currently available through QQ only. Search for group `733421889`, join and check the pinned announcement.
+
+The public beta will be available on [GitHub Releases](https://github.com/nanguoopxiao/make-a7c2-great-again/releases). [Join Discord](https://discord.gg/xV2ZpTyDsh) for international discussion.
 
 **Camera** Sony α7C II (ILCE-7CM2) · **Firmware baseline** 2.01 · **Desktop app** Windows 10/11 x64
 
-**Private beta. No public installer is available yet.** The software is free to use. The core source code is private. Check [GitHub Releases](https://github.com/nanguoopxiao/make-a7c2-great-again/releases) for future downloads.
+The software is free to use. The core source code is private.
 
 **v0.1** introduces full-frame 4K60, oversampled 1080p60, H.265 4K30 and 3:2 Open Gate.<br>
 **v0.2** will keep all four and add 5.8K oversampled 4K50 and 3.2K100p.
