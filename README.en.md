@@ -6,6 +6,8 @@
 
 **Get the v0.1 private beta** · The installer is currently available through QQ only. Search for group `733421889`, join and check the pinned announcement.
 
+**[Install v0.1 step by step](docs/install.en.md)** · Leave the cable unplugged until the app asks you to connect.
+
 The public beta will be available on [GitHub Releases](https://github.com/nanguoopxiao/a7c2-spectraforge/releases). [Join Discord](https://discord.gg/xV2ZpTyDsh) for international discussion.
 
 **Camera** Sony α7C II (ILCE-7CM2) · **Firmware baseline** 2.01 · **Desktop app** Windows 10/11 x64

@@ -6,6 +6,8 @@
 
 **获取 v0.1 内测包**　目前仅通过 QQ 群提供。请在 QQ 搜索群号 `733421889`，加群后查看群公告。
 
+**[第一次刷入？查看 v0.1 图文教程](docs/install.md)**　先别插线，等工具提示再连接相机。
+
 公测开始后，安装包将上传至 [GitHub Releases](https://github.com/nanguoopxiao/a7c2-spectraforge/releases)。国际交流请[加入 Discord](https://discord.gg/xV2ZpTyDsh)。
 
 [English](README.en.md) · [模式与码率](docs/modes.md) · [内测说明](docs/beta.md) · [开发手记](#notes) · [提交问题](https://github.com/nanguoopxiao/a7c2-spectraforge/issues)
