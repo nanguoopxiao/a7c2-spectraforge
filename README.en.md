@@ -8,22 +8,36 @@
 
 **Camera** Sony α7C II (ILCE-7CM2) · **Firmware baseline** 2.01 · **Desktop app** Windows 10/11 x64
 
-This independent project adds six recording modes to the α7C II. All six have produced short clips on our development camera. Each clip is recorded to the memory card in the camera.
+**Private beta. No public installer is available yet.** The software is free to use. The core source code is private. Check [GitHub Releases](https://github.com/nanguoopxiao/make-a7c2-great-again/releases) for future downloads.
 
-> **Private beta.** No public installer is available yet. The software is free to use. We do not sell activation codes or feature unlocks. The core source code is private. Check [Releases](https://github.com/nanguoopxiao/make-a7c2-great-again/releases) for future downloads.
+**v0.1** introduces full-frame 4K60, oversampled 1080p60, H.265 4K30 and 3:2 Open Gate.<br>
+**v0.2** will keep all four and add 5.8K oversampled 4K50 and 3.2K100p.
 
-## Which mode fits your shot?
+## v0.1 · Four NTSC modes, 23 recording options
 
-| System | Mode | File on the card | Why use it? |
-| --- | --- | --- | --- |
-| NTSC | Full-frame 4K60 | 3840 × 2160 · 59.94p | Keep the wide field of view when you cannot step back. |
-| NTSC | Oversampled 1080p60 | 1920 × 1080 · 59.94p | Downsample a 3.5K readout in camera for a Full HD delivery. |
-| NTSC | H.265 4K30 | 3840 × 2160 · 29.97p | Record full-frame UHD in 10-bit HEVC. |
-| NTSC | 3:2 Open Gate | 3456 × 2304 · 59.94p | Frame once for landscape and portrait edits. |
-| PAL | 5.8K oversampled 4K50 | 3840 × 2160 · 50p | Trade some width for finer detail. |
-| PAL | 3.2K100p | 3168 × 1782 · 100p | Conform to 25p for four seconds of playback per second captured. |
+Each column specifies a codec, chroma sampling and bit depth. Each number is a selectable bitrate in Mbps. A dash means the combination is unavailable.
 
-**v0.1** includes the four NTSC modes. **v0.2** keeps them and adds the two PAL modes. Only the modes for the selected system are available at any given time.
+| Mode and recorded file | H.264<br>4:2:0 8-bit | H.264<br>4:2:2 10-bit | H.265<br>4:2:0 10-bit | H.265<br>4:2:2 10-bit |
+| :--- | :---: | :---: | :---: | :---: |
+| **Full-frame 4K60**<br>3840 × 2160 · 59.94p | 150 | 200 | 150, 75, 45 | 200, 100 |
+| **3.5K oversampled 1080p60**<br>1920 × 1080 · 59.94p | 50, 25 | 50 | — | — |
+| **Full-frame H.265 4K30**<br>3840 × 2160 · 29.97p | — | — | 100, 50, 30 | 140, 70, 42 |
+| **3:2 Open Gate**<br>3456 × 2304 · 59.94p | 150 | 200 | 150, 75, 45 | 200, 100 |
+
+For example, 3.5K oversampled 1080p60 has two **50 Mbps** options. H.264 4:2:0 records in 8-bit, while H.264 4:2:2 records in 10-bit.
+
+## v0.2 · Two new PAL modes, 14 additional recording options
+
+v0.2 will offer **6 modes and 37 recording options** in total. Select PAL for the two modes below or NTSC for the four modes above. Bitrates are in Mbps.
+
+| Mode and recorded file | H.264<br>4:2:0 8-bit | H.264<br>4:2:2 10-bit | H.265<br>4:2:0 10-bit | H.265<br>4:2:2 10-bit |
+| :--- | :---: | :---: | :---: | :---: |
+| **5.8K oversampled 4K50**<br>3840 × 2160 · 50p | 150 | 200 | 150, 75, 45 | 200, 100 |
+| **3.2K100p**<br>3168 × 1782 · 100p | 100 | — | 200, 100, 60 | 280, 140, 84 |
+
+All seven 5.8K oversampled 4K50 settings have produced short clips across several development builds. Long recording sessions remain unverified. In 3.2K100p, one second of action plays for four seconds when conformed to 25p.
+
+> **Beta notice**　This unofficial beta may freeze or behave unexpectedly, so [read the beta notes](docs/beta.md) and proceed at your own risk.
 
 ## Two ways to record UHD
 
@@ -40,18 +54,6 @@ In a fixed-camera comparison, the same battery label appeared about **1.16×** a
 ![Open Gate framing illustration with 16:9 and 9:16 crops](assets/open-gate.svg)
 
 Starting from a 3456 × 2304 Open Gate file, the largest 16:9 crop is 3456 × 1944. A full-height 9:16 crop gives you 1296 × 2304, enough to deliver 1080 × 1920 without upscaling.
-
-## Recorded clips
-
-The [31-clip data table](docs/data/recordings.csv) includes the two clips used for the framing comparison, seven Open Gate recordings and examples of earlier failures. C0144 decoded for all 624 frames yet showed severe banding. File properties alone cannot establish image quality. The last four rows use saved MP4 metadata from short recordings. We did not decode those four files in full.
-
-## Before testing
-
-The Windows beta includes USB driver setup, Wi-Fi pairing, preflight checks and installation. Driver changes can affect USB card access. The integrated installers have passed offline checks. A complete first installation on an unmodified camera, long recording sessions and restoration to stock remain unverified with these builds.
-
-**Installing modifies system files on the camera.** Earlier builds have frozen during mode changes or started with greyed-out menus. A failed installation could leave the camera unable to start and require paid repair. Avoid using beta software for an irreplaceable shoot.
-
-If a write is interrupted, keep the camera powered and save the error log. Avoid repeated installation or recovery attempts while the result is unknown. For [bug reports](https://github.com/nanguoopxiao/make-a7c2-great-again/issues), include your build, video system, exact sequence of mode changes and whether the battery stayed in the camera. Remove personal details, serial numbers, IP addresses and file paths before sharing.
 
 ## Credits
 
