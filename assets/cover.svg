@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1248" height="328" viewBox="0 0 1248 328" role="img" aria-labelledby="title desc">
-<title id="title">Make A7C2 Great Again</title>
+<title id="title">SpectraForge for Sony α7C II</title>
 <desc id="desc">Sony α7C II video extensions. A silver and black camera body, illustrated with a sensor and orange mount ring.</desc>
 <defs>
  <radialGradient id="light" cx=".78" cy=".43" r=".58"><stop stop-color="#3b494f"/><stop offset=".44" stop-color="#20282e"/><stop offset="1" stop-color="#121416"/></radialGradient>
@@ -14,8 +14,8 @@
  <text x="89" y="63" fill="#ff996f" font-weight="bold" font-size="21" letter-spacing="3.2">ILCE-7CM2</text>
  <path d="M244 46v19" stroke="#575d62" stroke-width="2"/>
  <text x="264" y="63" fill="#c1c8cf" font-size="20" letter-spacing="2.6">VIDEO EXTENSIONS</text>
- <text x="56" y="154" fill="#faf9f6" font-size="78" font-weight="bold" letter-spacing="-2.7">Make A7C2</text>
- <text x="56" y="234" fill="#faf9f6" font-size="78" font-weight="bold" letter-spacing="-2.7">Great Again</text>
+ <text x="56" y="168" fill="#faf9f6" font-size="88" font-weight="bold" letter-spacing="-3">SpectraForge</text>
+ <text x="60" y="228" fill="#ff996f" font-size="39" font-weight="bold" letter-spacing="-1">Sony α7C II</text>
  <text x="60" y="286" fill="#c9cfd2" font-size="23" letter-spacing=".45">4K60 <tspan fill="#ff8b5f"> / </tspan> 3:2 Open Gate <tspan fill="#ff8b5f"> / </tspan> 5.8K → 4K50 <tspan fill="#ff8b5f"> / </tspan> 3.2K100</text>
 </g>
 <g fill="none" stroke="#c5d6de" stroke-opacity=".5" stroke-width="2">

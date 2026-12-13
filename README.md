@@ -1,14 +1,14 @@
-![Make A7C2 Great Again · Sony α7C II 机内视频扩展](assets/cover.svg)
+![SpectraForge · Sony α7C II 机内视频扩展](assets/cover.svg)
 
-# 索尼 α7C II 机内视频扩展
+# SpectraForge · 索尼 α7C II 机内视频扩展
 
 <a id="community"></a>
 
 **获取 v0.1 内测包**　目前仅通过 QQ 群提供。请在 QQ 搜索群号 `733421889`，加群后查看群公告。
 
-公测开始后，安装包将上传至 [GitHub Releases](https://github.com/nanguoopxiao/make-a7c2-great-again/releases)。国际交流请[加入 Discord](https://discord.gg/xV2ZpTyDsh)。
+公测开始后，安装包将上传至 [GitHub Releases](https://github.com/nanguoopxiao/a7c2-spectraforge/releases)。国际交流请[加入 Discord](https://discord.gg/xV2ZpTyDsh)。
 
-[English](README.en.md) · [模式与码率](docs/modes.md) · [内测说明](docs/beta.md) · [开发手记](#notes) · [提交问题](https://github.com/nanguoopxiao/make-a7c2-great-again/issues)
+[English](README.en.md) · [模式与码率](docs/modes.md) · [内测说明](docs/beta.md) · [开发手记](#notes) · [提交问题](https://github.com/nanguoopxiao/a7c2-spectraforge/issues)
 
 **适用机型**　Sony α7C II（ILCE-7CM2） · 原厂固件 **2.01** · Windows 10 / 11 x64
 
@@ -82,7 +82,7 @@ v0.2 将提供 **6 种模式、37 个录制档位**。切换到 PAL 后可选下
 
 ---
 
-由 [@nanguoopxiao](https://github.com/nanguoopxiao) 维护 · 非索尼官方项目 · [项目主页](https://github.com/nanguoopxiao/make-a7c2-great-again)
+由 [@nanguoopxiao](https://github.com/nanguoopxiao) 维护 · 非索尼官方项目 · [项目主页](https://github.com/nanguoopxiao/a7c2-spectraforge)
 
 <a name="english-overview"></a>
 

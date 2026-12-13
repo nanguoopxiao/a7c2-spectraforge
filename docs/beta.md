@@ -2,7 +2,7 @@
 
 # 在自己的 α7C II 上使用之前
 
-**v0.1 内测包目前仅通过 QQ 群提供。** 搜索群号 `733421889`，加群后查看群公告，下载前请核对版本和文件名。公测开始后，安装包会上传至 [GitHub Releases](https://github.com/nanguoopxiao/make-a7c2-great-again/releases)。
+**v0.1 内测包目前仅通过 QQ 群提供。** 搜索群号 `733421889`，加群后查看群公告，下载前请核对版本和文件名。公测开始后，安装包会上传至 [GitHub Releases](https://github.com/nanguoopxiao/a7c2-spectraforge/releases)。
 
 如需解压口令，请查看群公告。口令只用于解压，无需购买激活码或付费解锁。
 
@@ -71,7 +71,7 @@ v0.2 的六项分属两种制式，NTSC 四项、PAL 两项。若原厂视频选
 - **中文交流**　在 QQ 中搜索群号 `733421889`。
 - **国际交流**　[加入 Discord 服务器](https://discord.gg/xV2ZpTyDsh)。
 
-遇到需要跟踪的故障，请在 [GitHub Issues](https://github.com/nanguoopxiao/make-a7c2-great-again/issues) 搜索已有报告。相同问题可以补充到原帖，新问题请单独开帖。
+遇到需要跟踪的故障，请在 [GitHub Issues](https://github.com/nanguoopxiao/a7c2-spectraforge/issues) 搜索已有报告。相同问题可以补充到原帖，新问题请单独开帖。
 
 ### 反馈时请写清操作顺序
 

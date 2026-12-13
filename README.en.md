@@ -1,12 +1,12 @@
-[简体中文](README.md) · [Recording settings](docs/modes.md) · [Test notes](docs/validation.md) · [Report a bug](https://github.com/nanguoopxiao/make-a7c2-great-again/issues)
+[简体中文](README.md) · [Recording settings](docs/modes.md) · [Test notes](docs/validation.md) · [Report a bug](https://github.com/nanguoopxiao/a7c2-spectraforge/issues)
 
-![Make A7C2 Great Again](assets/cover.svg)
+![SpectraForge](assets/cover.svg)
 
-# In-camera video extensions for the Sony α7C II
+# SpectraForge · In-camera video extensions for the Sony α7C II
 
 **Get the v0.1 private beta** · The installer is currently available through QQ only. Search for group `733421889`, join and check the pinned announcement.
 
-The public beta will be available on [GitHub Releases](https://github.com/nanguoopxiao/make-a7c2-great-again/releases). [Join Discord](https://discord.gg/xV2ZpTyDsh) for international discussion.
+The public beta will be available on [GitHub Releases](https://github.com/nanguoopxiao/a7c2-spectraforge/releases). [Join Discord](https://discord.gg/xV2ZpTyDsh) for international discussion.
 
 **Camera** Sony α7C II (ILCE-7CM2) · **Firmware baseline** 2.01 · **Desktop app** Windows 10/11 x64
 
