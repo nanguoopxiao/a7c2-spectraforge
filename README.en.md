@@ -49,15 +49,17 @@ The stock camera uses an APS-C / Super 35mm field of view for 4K 50p and 60p. [S
 
 Our full-frame 4K60 mode upscales a roughly 3.5K-wide readout. The 50p mode downsamples a 5760 × 3240 input to UHD. Both produce a 3840 × 2160 file.
 
-![Framing diagram based on two recordings of the same battery label](assets/4k-framing.svg)
+![Equal UHD frames. The battery label spans about 16% more pixels in the 50p frame on the right, where the two outer dots fall outside the frame.](assets/4k-framing.svg)
 
-In a fixed-camera comparison, the same battery label appeared about **1.16×** as large in the 50p recording. Fine print was slightly easier to read after matching the label size. The illustration shows framing only. The 1.16× figure measures subject size in that shot. This test does not quantify resolving power.
+The markers span the width of the battery label. With the camera position and focal length fixed, the label was about **1.16× as wide** in the 50p shot as in the 60p shot. This ratio describes framing. It doesn't measure sharpness. After matching the label size, we found the fine print slightly easier to read in the 50p shot.
 
 ## One take, two edits
 
-![Open Gate framing illustration with 16:9 and 9:16 crops](assets/open-gate.svg)
+Open Gate records a **3456 × 2304** frame. A landscape crop keeps the full width, so you can move it up or down to adjust headroom. A portrait crop keeps the full height, so you can slide it left or right to follow a subject.
 
-Starting from a 3456 × 2304 Open Gate file, the largest 16:9 crop is 3456 × 1944. A full-height 9:16 crop gives you 1296 × 2304, enough to deliver 1080 × 1920 without upscaling.
+![A 3:2 original, a 16:9 landscape crop in orange and a 9:16 portrait crop in green. The boat and sun stay the same size in all three views.](assets/open-gate.svg)
+
+All three views use the same scale. With both crops centered, the orange frame trims 180 pixels from each of the top and bottom edges, leaving **3456&nbsp;×&nbsp;1944**. The green frame trims 1080 pixels from each side, leaving **1296&nbsp;×&nbsp;2304**, enough to deliver 1080 × 1920 without upscaling.
 
 ## Credits
 

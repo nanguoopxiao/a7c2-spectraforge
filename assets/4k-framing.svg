@@ -1,36 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="446" viewBox="0 0 1200 446" role="img" aria-labelledby="title desc">
-<title id="title">Two UHD recordings, different framing</title>
-<desc id="desc">A schematic of the same battery label shot from one position. Its measured linear size near three seconds was 1.159 times as large in the oversampled 50p recording as in the full-frame 59.94p recording. This is not an image sample.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="540" viewBox="0 0 1440 540" role="img" aria-labelledby="title desc">
+<title id="title">4K60 and 4K50 · equal UHD frames, different fields of view</title>
+<desc id="desc">At the same camera position and focal length, a battery label appears about 1.16 times as wide in the 50p recording. Both frames are 3840 by 2160. This illustration compares framing only.</desc>
 <defs>
- <pattern id="ticks" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#7a8a94" stroke-opacity=".29" stroke-width="1.5"/></pattern>
- <clipPath id="bounds"><rect x="-256" y="-144" width="512" height="288" rx="6"/></clipPath>
- <g id="view">
-  <rect x="-290" y="-160" width="580" height="320" fill="#222b32"/>
-  <rect x="-288" y="-160" width="576" height="320" fill="url(#ticks)"/>
-  <g stroke="#a0b7c4" stroke-width="2" opacity=".52">
-   <path d="M-232-70V70m464-140V70M-202 44h25m349 0h25M-206-45h27m359 0h27"/>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+  <path d="M40 0H0V40" fill="none" stroke="#91a3b0" stroke-opacity=".28" stroke-width="2"/>
+ </pattern>
+ <clipPath id="uhd"><rect x="-320" y="-180" width="640" height="360"/></clipPath>
+ <g id="scene">
+  <rect x="-320" y="-180" width="640" height="360" fill="#202b33"/>
+  <rect x="-320" y="-180" width="640" height="360" fill="url(#grid)"/>
+  <g stroke="#91a4b0" fill="none" stroke-width="3">
+   <path d="M-290-96V48M290-96V48M-264-24h32m-16-16v32M232-24h32m-16-16v32"/>
   </g>
-  <g fill="#b8c9d2"><circle cx="-232" r="5"/><circle cx="232" r="5"/></g>
-  <rect x="-130" y="-66" width="260" height="132" rx="14" fill="#11181d" stroke="#87939b" stroke-width="2"/>
-  <rect x="-115" y="-52" width="29" height="104" rx="5" fill="#333e46"/>
-  <g fill="#12181d"><rect x="-109" y="-42" width="17" height="6"/><rect x="-109" y="-30" width="17" height="6"/><rect x="-109" y="-18" width="17" height="6"/></g>
-  <rect x="-70" y="-48" width="180" height="96" rx="5" fill="#26313b" stroke="#71838f"/>
-  <path fill="#b1bdc8" d="M-54-32H20v10H-54zM-54-8H95v4H-54zM-54 4H83v4H-54zM-54 16H45v4H-54zM-54 28H1v4H-54z"/>
-  <path d="M80-27h14m-7-7v14M57-27h14" fill="none" stroke="#b1bdc8" stroke-width="3"/>
-  <path d="M-130 80v14m260-14v14M-130 88h260" stroke="currentColor" stroke-width="2"/>
+  <g fill="#c1ced6"><circle cx="-290" cy="-24" r="6"/><circle cx="290" cy="-24" r="6"/></g>
+  <rect x="-202" y="-120" width="404" height="168" rx="17" fill="#10171d" stroke="#96a7b2" stroke-width="3"/>
+  <rect x="-188" y="-102" width="28" height="132" rx="6" fill="#33414d"/>
+  <path d="M-181-85h14m-14 16h14m-14 16h14" stroke="#c8a96d" stroke-width="7"/>
+  <path d="M166-85h15m-15 16h15m-15 16h15m-15 16h15m-15 16h15m-15 16h15m-15 16h15" stroke="#394854" stroke-width="5"/>
+  <rect id="label" x="-144" y="-92" width="288" height="112" rx="5" fill="#d3dfe4"/>
+  <g stroke="#263542" fill="none">
+   <path d="M-123-66h85" stroke-width="13"/>
+   <path d="M-123-41H60M-123-25H40M-123-9H9" stroke-width="6"/>
+   <path d="M73-66h18m12 0h18m-9-9v18" stroke-width="4"/>
+   <path d="M79-41v33m8-33v33m5-33v33m10-33v33m6-33v33m11-33v33" stroke-width="3"/>
+  </g>
  </g>
+ <!-- The dimension endpoints coincide with the edges of the label, not the housing. -->
+ <path id="measure" d="M-144 25V103M144 25V103M-144 90H144" fill="none" stroke-width="4"/>
 </defs>
-<rect width="1200" height="446" rx="18" fill="#14181d"/>
-<g font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="600" text-anchor="middle">
- <text x="304" y="51" fill="#82e5cb">Full-frame 4K · 59.94p</text>
- <text x="896" y="51" fill="#ff9968">5.8K → 4K · 50p</text>
- <g transform="translate(304 224)" clip-path="url(#bounds)"><use xlink:href="#view" color="#82e5cb"/></g>
- <g transform="translate(896 224)" clip-path="url(#bounds)"><use xlink:href="#view" transform="scale(1.159294)" color="#ff9968"/></g>
- <rect x="48" y="80" width="512" height="288" rx="6" fill="none" stroke="#67d2bb" stroke-width="3"/>
- <rect x="640" y="80" width="512" height="288" rx="6" fill="none" stroke="#ff8847" stroke-width="3"/>
- <text x="304" y="341" font-size="23" fill="#82e5cb">1.000×</text>
- <text x="896" y="357" font-size="23" fill="#ffb18c">1.159×</text>
- <text x="304" y="414" fill="#c1c9d0" font-size="22">3840 × 2160</text>
- <text x="896" y="414" fill="#c1c9d0" font-size="22">3840 × 2160</text>
+<rect width="1440" height="540" rx="22" fill="#14181d"/>
+<!-- A fixed 640 x 360 output window on both sides. The 3 s sample
+     gives a uniform 1.159294 scale for the scene inside the second window. -->
+<g transform="translate(368 270)">
+ <g clip-path="url(#uhd)"><use xlink:href="#scene"/></g>
+ <g stroke="#68eacc" fill="none">
+  <rect x="-320" y="-180" width="640" height="360" stroke-width="4"/>
+  <use xlink:href="#measure"/>
+ </g>
+</g>
+<g transform="translate(1072 270)">
+ <g clip-path="url(#uhd)"><use xlink:href="#scene" transform="scale(1.159294)"/></g>
+ <g stroke="#ff995f" fill="none">
+  <rect x="-320" y="-180" width="640" height="360" stroke-width="4"/>
+  <use xlink:href="#measure" transform="scale(1.159294 1)"/>
+ </g>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif" font-weight="600" text-anchor="middle">
+ <g font-size="40">
+  <text x="368" y="60" fill="#68eacc">Full-frame 4K60</text>
+  <text x="1072" y="60" fill="#ff995f">5.8K → 4K50</text>
+ </g>
+ <g font-size="38">
+  <text x="368" y="422" fill="#68eacc">1.00×</text>
+  <text x="1072" y="422" fill="#ff995f">≈ 1.16×</text>
+ </g>
+ <g font-size="34" fill="#f5f7f9">
+  <text x="368" y="511">3840 × 2160</text>
+  <text x="1072" y="511">3840 × 2160</text>
+ </g>
 </g>
 </svg>

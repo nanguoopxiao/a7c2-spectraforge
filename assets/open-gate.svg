@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="532" viewBox="0 0 1440 532" role="img" aria-labelledby="title desc">
 <title id="title">3:2 Open Gate · two crops from one recording</title>
-<desc id="desc">A framing illustration. A 3456 by 2304 source with a 3456 by 1944 landscape crop and a 1296 by 2304 portrait crop. The drawings on the right use exactly those portions of the same source.</desc>
+<desc id="desc">All three views use the same scale. The landscape crop keeps the full width of the original. The portrait crop keeps its full height. The sailboat and sun stay the same size.</desc>
 <defs>
  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#334668"/><stop offset=".56" stop-color="#c77665"/><stop offset="1" stop-color="#ffce85"/></linearGradient>
  <linearGradient id="water" x2="0" y2="1"><stop stop-color="#ac8175"/><stop offset=".35" stop-color="#526778"/><stop offset="1" stop-color="#1c3544"/></linearGradient>
@@ -21,25 +21,39 @@
   <path d="M212 282l15-2 62 3-27 7-37-4m35 11h19l-13 3z" fill="#1c344a" opacity=".5"/>
   <path d="M183 86q8-2 14 4 3-8 11-10m8-12q7 0 10 4 4-7 10-7" fill="none" stroke="#26354a" stroke-width="2.5" stroke-linecap="round"/>
  </g>
- <clipPath id="horizontal"><rect width="528" height="297" y="27.5"/></clipPath>
- <clipPath id="vertical"><rect x="165" width="198" height="352"/></clipPath>
 </defs>
-<rect width="1200" height="460" rx="18" fill="#14181d"/>
-<g font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="23" text-anchor="middle">
- <text x="294" y="44" fill="#f7f6f3">3:2  ·  3456 × 2304</text>
- <g transform="translate(30 70)">
-  <use xlink:href="#scene"/>
-  <rect width="528" height="297" y="27.5" fill="none" stroke="#ff8e54" stroke-width="4"/>
-  <rect x="165" width="198" height="352" fill="none" stroke="#6ef1d1" stroke-width="4"/>
+<rect width="1440" height="532" rx="22" fill="#14181d"/>
+<!-- All viewports use 11/72 diagram units per source pixel.
+     The two crop outlines also bound the corresponding output viewports. -->
+<g transform="translate(40 90)">
+ <use xlink:href="#scene"/>
+ <g fill="none" stroke-width="4">
+  <rect width="528" height="352" stroke="#c4cbd2" stroke-width="2"/>
+  <rect id="wide-crop" y="27.5" width="528" height="297" stroke="#ff995f"/>
+  <rect id="tall-crop" x="165" width="198" height="352" stroke="#68eacc"/>
  </g>
- <path d="M582 245h33m-11-12 12 12-12 12" stroke-width="3" fill="none" stroke="#8b949f"/>
- <text x="802" y="127" fill="#ff9868">16:9</text>
- <g transform="translate(642 138.33333) scale(.6060606)" clip-path="url(#horizontal)"><use xlink:href="#scene"/></g>
- <rect x="642" y="155" width="320" height="180" fill="none" stroke="#ff8e54" stroke-width="3"/>
- <text x="802" y="375" fill="#ffc5a5">3456 × 1944</text>
- <text x="1080" y="68" fill="#6ef1d1">9:16</text>
- <g transform="translate(864 96) scale(.8181818)" clip-path="url(#vertical)"><use xlink:href="#scene"/></g>
- <rect x="999" y="96" width="162" height="288" fill="none" stroke="#6ef1d1" stroke-width="3"/>
- <text x="1080" y="424" fill="#b2f6e5">1296 × 2304</text>
+</g>
+<path d="M586 266h33m-12-13 13 13-13 13" stroke="#a8b5be" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<svg x="640" y="117.5" width="528" height="297" viewBox="0 27.5 528 297" overflow="hidden">
+ <use xlink:href="#scene"/>
+</svg>
+<svg x="1202" y="90" width="198" height="352" viewBox="165 0 198 352" overflow="hidden">
+ <use xlink:href="#scene"/>
+</svg>
+<g fill="none" stroke-width="4">
+ <rect x="640" y="117.5" width="528" height="297" stroke="#ff995f"/>
+ <rect x="1202" y="90" width="198" height="352" stroke="#68eacc"/>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" font-weight="600" fill="#f5f7f9">
+ <g font-size="43">
+  <text x="304" y="60">3:2</text>
+  <text x="904" y="60" fill="#ff995f">16:9</text>
+  <text x="1301" y="60" fill="#68eacc">9:16</text>
+ </g>
+ <g font-size="34">
+  <text x="304" y="505">3456 × 2304</text>
+  <text x="904" y="505">3456 × 1944</text>
+  <text x="1301" y="505">1296 × 2304</text>
+ </g>
 </g>
 </svg>
