@@ -2,6 +2,11 @@
 
 # Installing SpectraForge v0.1 on the Sony α7C II
 
+> [!IMPORTANT]
+> **If you have ever installed other third-party firmware, fully restore Sony's original firmware 2.01 before installing SpectraForge.**
+>
+> **Stop if you cannot confirm that the camera is back on stock firmware. Otherwise, we cannot reliably diagnose any problems that arise.** Resetting camera settings alone does not reinstall Sony firmware.
+
 **ILCE-7CM2 · Stock firmware 2.01 · Windows 10 or 11, 64-bit**
 
 Start with the USB cable **unplugged**. The installer identifies the camera over USB, then writes the extension over Wi-Fi. You don’t need to copy anything to a memory card.
@@ -11,7 +16,7 @@ Start with the USB cable **unplugged**. The installer identifies the camera over
 
 ## Before you connect
 
-Download the v0.1 ZIP from [QQ group 733421889](../README.md#community). The group announcement has the extraction password. Use an AES-compatible tool such as 7-Zip to extract the entire folder. Close other camera software and connect only one camera.
+Download the [v0.1 beta from GitHub Releases](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.1). Under **Assets**, select the file ending in `B01-QQ.zip`. The pinned announcement in [QQ group 733421889](../README.md#community) has the extraction password. Use an AES-compatible tool such as 7-Zip to extract the entire folder. Close other camera software and connect only one camera.
 
 Use a charged battery, a USB-C data cable and a Wi-Fi network that both devices can join. Switch the camera to Movie mode. Check the settings below, stop recording, exit playback and wait for the access lamp to go out.
 
@@ -103,7 +108,7 @@ Give live view a few seconds to settle after startup or a mode change. Record a 
 | Missing IP or failed connection | Check the camera’s current IP and the network on both devices. Guest networks may isolate devices. |
 | Preflight asks for NTSC | Before writing, end the temporary connection, switch to NTSC and let the camera restart. If it already restarted, select **返回 USB 重新连接**. Repeat step 1 even if the IP stayed the same. |
 | Disconnected during writing or result unknown | Keep power connected. Save the log. Don’t reinstall, clean up files or remove the battery. |
-| Menus stay grey or controls stop responding | Stop switching modes. Note the starting format, selected setting and which controls respond. You don’t need to trigger the problem again. |
+| The extension menu stays grey after installation | Stop switching modes. After disconnecting the installer and waiting for card activity to finish, follow the [full power cycle instructions](#dynamic-loading) below. |
 
 <a id="reinstall"></a>
 
@@ -114,5 +119,20 @@ The v0.1 installer cannot overwrite an existing installation or downgrade v0.2. 
 Click **打开记录文件夹** (Open records folder) at the bottom and keep the original successful installation record under `installations`. A failed preflight may create another `receipt.json`. Selecting a file in the cleanup dialog starts the cleanup process immediately. If unsure, stop and ask for help.
 
 Use **操作日志 → 复制本次错误** to copy the error. Remove serial numbers, IP addresses and personal paths before [reporting a problem](https://github.com/nanguoopxiao/a7c2-spectraforge/issues). Please keep full receipts and backups private.
+
+<a id="dynamic-loading"></a>
+
+## Wait a few seconds after startup or a mode change
+
+SpectraForge loads its components dynamically. **After turning on the camera or switching extension modes, wait a few seconds for live view to settle and the menu to become available before changing settings or recording.** Some options may briefly appear grey during loading.
+
+If the entire extension menu stays grey in shooting standby, the extension may have failed to start and disabled its controls as a precaution. A full power cycle usually restores the menu without reinstalling.
+
+> [!WARNING]
+> **Only follow these steps after a successful installation and disconnection from the PC. If a write is in progress, the connection dropped during a write or the result is uncertain, keep power connected and leave the battery in place.**
+
+1. Stop recording and exit playback. Wait for the access lamp to go out, switch off the camera and let it shut down completely.
+2. Disconnect USB and all external power. [Remove the battery](https://helpguide.sony.net/ilc/2360/v1/en/contents/0001D_insert_battery.html) for about **10 seconds**, reinsert it and switch on.
+3. Wait a few seconds and check **Extended Video Formats**. If the menu is still grey, [report the problem](beta.md#feedback) with the video system and recording setting you used.
 
 [Project home](../README.en.md) · [Recording settings](modes.md) · [Test notes](validation.md)

@@ -4,11 +4,13 @@
 
 <a id="community"></a>
 
-**获取 v0.1 内测包**　目前仅通过 QQ 群提供。请在 QQ 搜索群号 `733421889`，加群后查看群公告。
+**[下载 v0.1 内测包](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.1)**　与 QQ 群此前提供的安装包相同。请选择 `B01-QQ.zip` 结尾的附件，解压口令见 QQ 群 `733421889` 群公告。
+
+**[v0.11 更新预告](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.11-preview)**　修复 OG 防抖、放大对焦、对焦框显示及开机菜单偶发置灰问题。暂未提供 v0.11 安装包。
 
 **[第一次刷入？查看 v0.1 图文教程](docs/install.md)**　先别插线，等工具提示再连接相机。
 
-公测开始后，安装包将上传至 [GitHub Releases](https://github.com/nanguoopxiao/a7c2-spectraforge/releases)。国际交流请[加入 Discord](https://discord.gg/xV2ZpTyDsh)。
+[全部版本与更新说明](https://github.com/nanguoopxiao/a7c2-spectraforge/releases) · [加入 Discord](https://discord.gg/xV2ZpTyDsh)
 
 [English](README.en.md) · [模式与码率](docs/modes.md) · [内测说明](docs/beta.md) · [开发手记](#notes) · [提交问题](https://github.com/nanguoopxiao/a7c2-spectraforge/issues)
 

@@ -2,9 +2,9 @@
 
 # 在自己的 α7C II 上使用之前
 
-**v0.1 内测包目前仅通过 QQ 群提供。** 搜索群号 `733421889`，加群后查看群公告，下载前请核对版本和文件名。公测开始后，安装包会上传至 [GitHub Releases](https://github.com/nanguoopxiao/a7c2-spectraforge/releases)。
+**[从 GitHub Releases 下载 v0.1 内测包](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.1)**。请选择 `A7C2-SpectraForge-v0.1-Windows-x64-B01-QQ.zip`。它与 QQ 群此前提供的文件相同，已安装的机身无需重复刷入。
 
-如需解压口令，请查看群公告。口令只用于解压，无需购买激活码或付费解锁。
+解压口令见 QQ 群 `733421889` 群公告。口令只用于解压，无需购买激活码或付费解锁。刷入前请先阅读[安装教程](install.md)，尤其是关于其他第三方固件的提示。
 
 ## 先判断是否适合你
 
@@ -54,7 +54,7 @@ v0.2 的六项分属两种制式，NTSC 四项、PAL 两项。若原厂视频选
 
 **v0.1 能直接升级吗？**
 
-工具会核对受支持的已有版本。开发机完成过早期 v0.1 到 v0.2 的升级，当前整合包仍待完整实机验证。只有预检明确识别出支持的升级路径时才继续。若工具识别结果与你的安装历史不一致，请停止操作。
+目前可下载的 v0.1 工具箱用于首次安装，不能覆盖已有版本。[v0.11 更新预告](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.11-preview)仅列出修复内容，暂未提供安装包。请等对应版本发布后再按升级说明操作。
 
 **为什么工具提到 2.00？**
 

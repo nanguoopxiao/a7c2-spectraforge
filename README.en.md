@@ -4,11 +4,13 @@
 
 # SpectraForge · In-camera video extensions for the Sony α7C II
 
-**Get the v0.1 private beta** · The installer is currently available through QQ only. Search for group `733421889`, join and check the pinned announcement.
+**[Download the v0.1 beta](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.1)** · This is the same installer previously shared in QQ group `733421889`. Select the asset ending in `B01-QQ.zip`. The pinned group announcement has the extraction password.
+
+**[v0.11 preview](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.11-preview)** · The upcoming update addresses Open Gate stabilization, focus magnification, missing focus frames and occasional greyed-out menus at startup. There is no v0.11 installer attached.
 
 **[Install v0.1 step by step](docs/install.en.md)** · Leave the cable unplugged until the app asks you to connect.
 
-The public beta will be available on [GitHub Releases](https://github.com/nanguoopxiao/a7c2-spectraforge/releases). [Join Discord](https://discord.gg/xV2ZpTyDsh) for international discussion.
+[All releases and update notes](https://github.com/nanguoopxiao/a7c2-spectraforge/releases) · [Join Discord](https://discord.gg/xV2ZpTyDsh)
 
 **Camera** Sony α7C II (ILCE-7CM2) · **Firmware baseline** 2.01 · **Desktop app** Windows 10/11 x64
 
