@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="540" viewBox="0 0 1440 540" role="img" aria-labelledby="title desc">
-<title id="title">4K60 and 4K50 · equal UHD frames, different fields of view</title>
-<desc id="desc">At the same camera position and focal length, a battery label appears about 1.16 times as wide in the 50p recording. Both frames are 3840 by 2160. This illustration compares framing only.</desc>
+<title id="title">Full-frame 4K30 and 4K60 share the same field of view</title>
+<desc id="desc">The left frame represents stock full-frame 4K30 and SpectraForge full-frame 4K60. The dashed orange box covers 5760 of 7008 active pixels across. The right frame shows that area enlarged to illustrate the nominal 1.22× crop of 5.8K oversampled 4K50.</desc>
 <defs>
  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
   <path d="M40 0H0V40" fill="none" stroke="#91a3b0" stroke-opacity=".28" stroke-width="2"/>
@@ -9,10 +9,11 @@
  <g id="scene">
   <rect x="-320" y="-180" width="640" height="360" fill="#202b33"/>
   <rect x="-320" y="-180" width="640" height="360" fill="url(#grid)"/>
+  <g transform="translate(0 36)">
   <g stroke="#91a4b0" fill="none" stroke-width="3">
-   <path d="M-290-96V48M290-96V48M-264-24h32m-16-16v32M232-24h32m-16-16v32"/>
+   <path d="M-290-108V36M290-108V36M-248-36h32m-16-16v32M216-36h32m-16-16v32"/>
   </g>
-  <g fill="#c1ced6"><circle cx="-290" cy="-24" r="6"/><circle cx="290" cy="-24" r="6"/></g>
+  <g fill="#c1ced6"><circle cx="-290" cy="-36" r="7"/><circle cx="290" cy="-36" r="7"/></g>
   <rect x="-202" y="-120" width="404" height="168" rx="17" fill="#10171d" stroke="#96a7b2" stroke-width="3"/>
   <rect x="-188" y="-102" width="28" height="132" rx="6" fill="#33414d"/>
   <path d="M-181-85h14m-14 16h14m-14 16h14" stroke="#c8a96d" stroke-width="7"/>
@@ -24,39 +25,29 @@
    <path d="M73-66h18m12 0h18m-9-9v18" stroke-width="4"/>
    <path d="M79-41v33m8-33v33m5-33v33m10-33v33m6-33v33m11-33v33" stroke-width="3"/>
   </g>
+  </g>
  </g>
- <!-- The dimension endpoints coincide with the edges of the label, not the housing. -->
- <path id="measure" d="M-144 25V103M144 25V103M-144 90H144" fill="none" stroke-width="4"/>
 </defs>
 <rect width="1440" height="540" rx="22" fill="#14181d"/>
-<!-- A fixed 640 x 360 output window on both sides. The 3 s sample
-     gives a uniform 1.159294 scale for the scene inside the second window. -->
+<!-- Both panels have a 640 x 360 viewport. The inset is 60/73 of the
+     full-frame width and height. The right panel enlarges it by 73/60. -->
 <g transform="translate(368 270)">
  <g clip-path="url(#uhd)"><use xlink:href="#scene"/></g>
- <g stroke="#68eacc" fill="none">
-  <rect x="-320" y="-180" width="640" height="360" stroke-width="4"/>
-  <use xlink:href="#measure"/>
- </g>
+ <rect x="-320" y="-180" width="640" height="360" stroke="#68eacc" stroke-width="5" fill="none"/>
+ <rect x="-263.013699" y="-147.945205" width="526.027398" height="295.890410" stroke="#ff995f" stroke-width="4" stroke-dasharray="14 9" fill="none"/>
 </g>
 <g transform="translate(1072 270)">
- <g clip-path="url(#uhd)"><use xlink:href="#scene" transform="scale(1.159294)"/></g>
- <g stroke="#ff995f" fill="none">
-  <rect x="-320" y="-180" width="640" height="360" stroke-width="4"/>
-  <use xlink:href="#measure" transform="scale(1.159294 1)"/>
- </g>
+ <g clip-path="url(#uhd)"><use xlink:href="#scene" transform="scale(1.216666667)"/></g>
+ <rect x="-320" y="-180" width="640" height="360" stroke="#ff995f" stroke-width="5" fill="none"/>
 </g>
 <g font-family="Segoe UI,Arial,sans-serif" font-weight="600" text-anchor="middle">
- <g font-size="40">
-  <text x="368" y="60" fill="#68eacc">Full-frame 4K60</text>
+ <g font-size="43">
+  <text x="368" y="60" fill="#68eacc">Full-frame 4K30 / 4K60</text>
   <text x="1072" y="60" fill="#ff995f">5.8K → 4K50</text>
  </g>
- <g font-size="38">
-  <text x="368" y="422" fill="#68eacc">1.00×</text>
-  <text x="1072" y="422" fill="#ff995f">≈ 1.16×</text>
- </g>
- <g font-size="34" fill="#f5f7f9">
-  <text x="368" y="511">3840 × 2160</text>
-  <text x="1072" y="511">3840 × 2160</text>
+ <g font-size="39" fill="#f5f7f9">
+  <text x="368" y="511">Full frame · 1.00×</text>
+  <text x="1072" y="511">Nominal crop · ≈ 1.22×</text>
  </g>
 </g>
 </svg>

@@ -47,13 +47,14 @@ All seven 5.8K oversampled 4K50 settings have produced short clips across severa
 
 ## Two ways to record UHD
 
-The stock camera uses an APS-C / Super 35mm field of view for 4K 50p and 60p. [Sony Help Guide](https://helpguide.sony.net/ilc/2360/v1/en/contents/0404M_angle_of_view.html)
+At the same camera position, focal length and stabilization setting, **SpectraForge full-frame 4K60 matches the recorded field of view of Sony’s full-frame 4K30**. Sony’s stock 4K50 and 4K60 use an [APS-C / Super 35mm field of view](https://helpguide.sony.net/ilc/2360/v1/en/contents/0404M_angle_of_view.html).
 
-Our full-frame 4K60 mode upscales a roughly 3.5K-wide readout. The 50p mode downsamples a 5760 × 3240 input to UHD. Both produce a 3840 × 2160 file.
+- **Full-frame 4K60** upscales a roughly 3.5K-wide readout to UHD. It keeps the full width of the scene when you have no room to step back.
+- **5.8K oversampled 4K50** downsamples a 5760 × 3240 readout to UHD. Its **nominal 1.22× crop** gives you a wider view than stock 4K50.
 
-![Equal UHD frames. The battery label spans about 16% more pixels in the 50p frame on the right, where the two outer dots fall outside the frame.](assets/4k-framing.svg)
+![Full-frame 4K30 and full-frame 4K60 share the framing on the left. The dashed orange box shows the 5.8K window, shown at a nominal 1.22× crop on the right.](assets/4k-framing.svg)
 
-The markers span the width of the battery label. With the camera position and focal length fixed, the label was about **1.16× as wide** in the 50p shot as in the 60p shot. This ratio describes framing. It doesn't measure sharpness. After matching the label size, we found the fine print slightly easier to read in the 50p shot.
+The dashed box shows how much of the full sensor width the 5.8K window covers. It spans 5,760 of 7,008 active pixels, or about 82%. Both modes record 3840 × 2160 files.
 
 ## One take, two edits
 
