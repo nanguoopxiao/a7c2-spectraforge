@@ -1,33 +1,35 @@
 [Project home](../README.en.md) · [简体中文](install.md) · [Recording settings](modes.md) · [Troubleshooting](#trouble)
 
-# Installing SpectraForge v0.1 on the Sony α7C II
+# Installing or upgrading to SpectraForge v0.11 on the Sony α7C II
 
 > [!IMPORTANT]
-> **If you have ever installed other third-party firmware, fully restore Sony's original firmware 2.01 before installing SpectraForge.**
+> **First installation** requires Sony’s stock firmware 2.01. If you’ve used other third-party firmware, fully restore Sony 2.01 first. A settings reset alone will not reinstall the firmware.
 >
-> **Stop if you cannot confirm that the camera is back on stock firmware. Otherwise, we cannot reliably diagnose any problems that arise.** Resetting camera settings alone does not reinstall Sony firmware.
+> **Upgrading from [v0.1 B01](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.1)?** Keep the original installation record. You can upgrade directly once the tool verifies your camera files. Early v0.1 builds, v0.2, development builds and unknown modifications are unsupported. Stop if you’re unsure what’s installed.
 
 **ILCE-7CM2 · Stock firmware 2.01 · Windows 10 or 11, 64-bit**
 
 Start with the USB cable **unplugged**. The installer identifies the camera over USB, then writes the extension over Wi-Fi. You don’t need to copy anything to a memory card.
 
 > [!WARNING]
-> This unofficial extension changes camera system files. The camera may freeze, stop recording or fail to start. Use only a camera you own or have permission to modify. This guide covers a first installation. If you’ve used another modification, installed SpectraForge before or recently restored Sony firmware, [check the reinstall notes](#reinstall) first.
+> This unofficial extension changes camera system files. The camera may freeze, stop recording or fail to start. Use only a camera you own or have permission to modify. If you already have v0.11 B02, no reinstall is needed. For file conflicts, [check the reinstall notes](#reinstall).
 
 ## Before you connect
 
-Download the [v0.1 beta from GitHub Releases](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.1). Under **Assets**, select the file ending in `B01-QQ.zip`. The pinned announcement in [QQ group 733421889](../README.md#community) has the extraction password. Use an AES-compatible tool such as 7-Zip to extract the entire folder. Close other camera software and connect only one camera.
+Download the [v0.11 closed beta from GitHub Releases](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.11). Under **Assets**, select the file ending in `B02-QQ.zip`. The pinned announcement in [QQ group 733421889](../README.md#community) has the ZIP password. Use an AES-compatible tool such as 7-Zip to extract the full archive into a new folder. Close other camera software and connect only one camera.
 
 Use a charged battery, a USB-C data cable and a Wi-Fi network that both devices can join. Switch the camera to Movie mode. Check the settings below, stop recording, exit playback and wait for the access lamp to go out.
 
 | Camera MENU | Setting |
 | --- | --- |
-| Setup → Setup Option → [Version](https://helpguide.sony.net/ilc/2360/v1/en/contents/202h_version.html) | Check the **body** version is **2.01**. |
+| Setup → Setup Option → [Version](https://helpguide.sony.net/ilc/2360/v1/en/contents/202h_version.html) | A first install requires stock **2.01**. For an upgrade, let the tool verify the files. |
 | Setup → Area/Date → [NTSC/PAL Selector](https://helpguide.sony.net/ilc/2360/v1/en/contents/0601_pal_ntsc_select.html) | Skip this if already on **NTSC**. If you switch, let the camera restart before connecting. |
 | Shooting → Image Quality/Rec → [File Format](https://helpguide.sony.net/ilc/2360/v1/en/contents/0412B_file_format.html) | **XAVC S HD** |
 | Shooting → Image Quality/Rec → [Movie Settings](https://helpguide.sony.net/ilc/2360/v1/en/contents/0412B_movie_setting.html) → Rec Frame Rate | **60p**. Together with XAVC S HD, this is the stock HD60 setting the installer asks for. |
 
-The installer is in Chinese. The button labels below match the app. Screenshots show an offline demonstration of v0.1.
+**Turn off proxy recording.** If you have v0.1, select XAVC S HD in Sony’s File Format menu to exit the extension and return to HD60 standby.
+
+The installer is in Chinese. Screenshots show a v0.1 demo. Follow the button names and version prompts in the text for v0.11. [View the original v0.1 guide](https://github.com/nanguoopxiao/a7c2-spectraforge/blob/v0.1/docs/install.en.md)
 
 ## 1 · USB connection
 
@@ -59,11 +61,17 @@ When the installer shows **通过 Wi-Fi 连接** (Connect via Wi-Fi), make sure 
 
 ![Enter the camera’s current IP address above the orange button](../assets/install/wifi.png)
 
-## 3 · Preflight and backup
+## 3 · Check the version and installation requirements
 
-Click **安装预检与备份** (Check and back up). The app checks the camera and saves an installation record on the PC. You don’t need to supply a firmware backup.
+Click **检查版本与安装条件** (Check version and installation requirements). The tool checks the files on the camera and saves a record on the PC. Use the same v0.11 installer for a first installation or an upgrade.
 
-Look for **可以安装 v0.1** (Ready to install v0.1) and four NTSC modes. Click **查看并确认安装** (Review installation). You can still cancel. Stop if the version or proposed action is unexpected.
+| Camera | Expected message | Next step |
+| --- | --- | --- |
+| Stock 2.01 | 可以安装 v0.11 | Click 查看并确认安装 (Review installation). |
+| Matching v0.1 B01 | 可以升级到 v0.11 | Click 查看并确认升级 (Review upgrade). |
+| Already matches v0.11 | 本次未改动持久文件 | End the temporary connection. No reinstall is needed. |
+
+If the version or action differs from what you expect, stop and save the log. Do not try to force an installation after a failed check.
 
 <details>
 <summary>Show the preflight result</summary>
@@ -74,13 +82,13 @@ Look for **可以安装 v0.1** (Ready to install v0.1) and four NTSC modes. Clic
 
 ## 4 · Write, verify and restart
 
-Review the version and record location in the confirmation dialog. Confirming starts the write. The **2.00** value prepares the camera’s updater for a possible future return to Sony firmware. The underlying firmware remains **2.01**.
+Review the version, action and record location in the confirmation dialog. Confirming starts the write. On a first install, **2.00** prepares the camera’s updater for a possible future return to Sony firmware. The underlying firmware remains **2.01**.
 
 > [!IMPORTANT]
 > Keep power and Wi-Fi stable. Prevent the PC from sleeping. Don’t record, change modes or power off during the write. If the connection drops or the result is unclear, keep the camera powered and save the log.
 
-1. Wait for **v0.1 写入成功** (Write successful). Click **结束临时连接** (End temporary connection).
-2. Wait for the green banner **v0.1 写入成功 · 电脑连接已关闭**. The app returns to step 1. You’re done with the PC.
+1. Wait for **v0.11 写入成功** (Write successful). Click **结束临时连接** (End temporary connection).
+2. Wait for the green banner **v0.11 写入成功 · 电脑连接已关闭**. The app returns to step 1. You’re done with the PC.
 3. Switch the camera off. Wait until it has shut down and the access lamp is off. Disconnect USB and external power, remove the battery for about **10 seconds**, then reinsert it and switch on. A quick OFF/ON may preserve the previous session.
 
 <details>
@@ -94,7 +102,7 @@ Review the version and record location in the confirmation dialog. Confirming st
 
 ## Find the new modes
 
-In NTSC Movie mode, open **MENU → Shooting → Image Quality/Rec → Extended Video Formats** (扩展视频格式). v0.1 offers full-frame 4K60, oversampled 1080p60, H.265 4K30 and 3.5K60 Open Gate.
+In NTSC Movie mode, open **MENU → Shooting → Image Quality/Rec → Extended Video Formats** (扩展视频格式). v0.11 offers full-frame 4K60, oversampled 1080p60, H.265 4K30 and 3.5K60 Open Gate.
 
 Give live view a few seconds to settle after startup or a mode change. Record a short test clip, stop and play it back in the camera. To leave an extension mode, select a stock **File Format**. You won’t need to reinstall after changing the battery.
 
@@ -114,7 +122,7 @@ Give live view a few seconds to settle after startup or a mode change. Record a 
 
 ### Previously modified or restored cameras
 
-The v0.1 installer cannot overwrite an existing installation or downgrade v0.2. If you see **目标已有文件，停止覆盖** (Target already exists) after a Sony firmware restore, leave the files in place.
+The v0.11 installer upgrades only a verified v0.1 revision and does not offer a one-click downgrade. If you see **目标已有文件，停止覆盖** (Target already exists) after a Sony firmware restore, leave the files in place.
 
 Click **打开记录文件夹** (Open records folder) at the bottom and keep the original successful installation record under `installations`. A failed preflight may create another `receipt.json`. Selecting a file in the cleanup dialog starts the cleanup process immediately. If unsure, stop and ask for help.
 

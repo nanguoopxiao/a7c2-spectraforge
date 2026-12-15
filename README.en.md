@@ -4,15 +4,15 @@
 
 # SpectraForge · In-camera video extensions for the Sony α7C II
 
-**[Download the v0.1 closed beta](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.1)** · Select the asset ending in `B01-QQ.zip`. It’s the same installer previously shared in the group. **Join QQ group `733421889` for free and check the pinned announcement for the ZIP password.**
+**[Download the v0.11 closed beta](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.11)** · Under Assets, select the file ending in `B02-QQ.zip`. **Join QQ group `733421889` for free and check the pinned announcement for the ZIP password.**
+
+**What changed in v0.11?** This update fixes stabilization, focus frames and live view during focus magnification in 3:2 Open Gate. It also removes duplicate entries from Sony’s File Format menu and simplifies menu loading at startup. All four NTSC modes remain available.
+
+**[Install or upgrade to v0.11](docs/install.en.md)** · The same tool supports a first installation on stock 2.01 and an upgrade from [v0.1 B01](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.1) once the installer verifies the installed files. If you already have v0.11 B02, you can skip this update.
 
 > **Why is the ZIP password shared through QQ?** Bugs in the closed beta can cause the camera to freeze or stop recording. Sharing the password in the group gives testers a chance to review known issues before installing. We can also alert testers to new risks and collect feedback there.
 >
 > **When the public beta begins**, you’ll be able to download the tool directly from [GitHub Releases](https://github.com/nanguoopxiao/a7c2-spectraforge/releases) without joining a group or entering a ZIP password.
-
-**[v0.11 preview](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.11-preview)** · The upcoming update addresses Open Gate stabilization, focus magnification, missing focus frames and occasional greyed-out menus at startup. There is no v0.11 installer attached.
-
-**[Install v0.1 step by step](docs/install.en.md)** · Leave the cable unplugged until the app asks you to connect.
 
 [All releases and update notes](https://github.com/nanguoopxiao/a7c2-spectraforge/releases) · [Join Discord](https://discord.gg/xV2ZpTyDsh)
 
@@ -20,10 +20,7 @@
 
 The software is free to use. The core source code is private.
 
-**v0.1** introduces full-frame 4K60, oversampled 1080p60, H.265 4K30 and 3:2 Open Gate.<br>
-**v0.2** will keep all four and add 5.8K oversampled 4K50 and 3.2K100p.
-
-## v0.1 · Four NTSC modes, 23 recording options
+## v0.11 · Four NTSC modes, 23 recording options
 
 Each column specifies a codec, chroma sampling and bit depth. Each number is a selectable bitrate in Mbps. A dash means the combination is unavailable.
 

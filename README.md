@@ -4,15 +4,15 @@
 
 <a id="community"></a>
 
-**[下载 v0.1 内测包](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.1)**　请选择文件名以 `B01-QQ.zip` 结尾的附件。它与此前的群内版本相同。**解压密码见 QQ 群 `733421889` 群公告，加群免费。**
+**[下载 v0.11 内测包](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.11)**　请在 Assets 中选择以 `B02-QQ.zip` 结尾的附件。**解压密码见 QQ 群 `733421889` 群公告，加群免费。**
+
+**v0.11 更新了什么？** 修正 3:2 Open Gate（OG）的防抖、对焦框显示和放大对焦取景，移除原厂「文件格式」中的重复入口，减少开机时的菜单加载步骤。仍提供四项 NTSC 功能。
+
+**[首次安装或从 v0.1 升级](docs/install.md)**　原厂 2.01 可以直接初装。已安装本站 [v0.1 B01](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.1) 的机身可用同一工具升级，以版本检查结果为准。已装 v0.11 B02 无需重复刷入。
 
 > **为什么内测包要设密码？** 内测版还不够稳定，可能出现死机、录制中断等问题。我们通过群公告提供密码，方便大家在安装前了解已知问题。发现新风险时，我们也能及时在群里提醒大家、收集反馈。
 >
 > **公测开始后**，我们会在 [GitHub Releases](https://github.com/nanguoopxiao/a7c2-spectraforge/releases) 直接提供工具，届时无需加群，也无需解压密码。
-
-**[v0.11 更新预告](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.11-preview)**　修复 OG 防抖、放大对焦、对焦框显示及开机菜单偶发置灰问题。暂未提供 v0.11 安装包。
-
-**[第一次刷入？查看 v0.1 图文教程](docs/install.md)**　先别插线，等工具提示再连接相机。
 
 [全部版本与更新说明](https://github.com/nanguoopxiao/a7c2-spectraforge/releases) · [加入 Discord](https://discord.gg/xV2ZpTyDsh)
 
@@ -22,10 +22,7 @@
 
 项目免费使用，核心源码暂未公开。
 
-**v0.1** 首发全幅 4K60、超采 1080p60、H.265 4K30 和 3:2 Open Gate。<br>
-**v0.2** 将保留以上四项，新增 5.8K 超采 4K50 和 3.2K100p。
-
-## v0.1 · 4 种 NTSC 模式，共 23 档
+## v0.11 · 4 种 NTSC 模式，共 23 档
 
 下表按编码、色度采样和位深分列。数字为标称码率（Mbps），每个数字代表一档，横线表示该组合不可选。
 
