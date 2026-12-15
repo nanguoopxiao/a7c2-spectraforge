@@ -4,7 +4,13 @@
 
 **[从 GitHub Releases 下载 v0.1 内测包](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.1)**。请选择 `A7C2-SpectraForge-v0.1-Windows-x64-B01-QQ.zip`。它与 QQ 群此前提供的文件相同，已安装的机身无需重复刷入。
 
-解压口令见 QQ 群 `733421889` 群公告。口令只用于解压，无需购买激活码或付费解锁。刷入前请先阅读[安装教程](install.md)，尤其是关于其他第三方固件的提示。
+## 为什么内测包有解压密码？
+
+内测版仍可能出现死机、录制中断等问题。我们暂时给压缩包设置了密码，在 QQ 群 `733421889` 的群公告里提供。这样，大家在解压前就能看到已知问题和使用提醒。发现新问题时，我们也能及时通知参与内测的机主，并在群里收集反馈。
+
+**加群和使用工具都免费。** 密码只用于解压，无需购买激活码。公测开始后，工具将直接在 [GitHub Releases](https://github.com/nanguoopxiao/a7c2-spectraforge/releases) 提供下载，无需加群或输入解压密码。
+
+刷入前请先阅读[安装教程](install.md)，尤其是关于其他第三方固件的提示。
 
 ## 先判断是否适合你
 

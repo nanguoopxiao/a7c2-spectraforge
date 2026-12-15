@@ -4,7 +4,11 @@
 
 <a id="community"></a>
 
-**[下载 v0.1 内测包](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.1)**　与 QQ 群此前提供的安装包相同。请选择 `B01-QQ.zip` 结尾的附件，解压口令见 QQ 群 `733421889` 群公告。
+**[下载 v0.1 内测包](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.1)**　请选择文件名以 `B01-QQ.zip` 结尾的附件。它与此前的群内版本相同。**解压密码见 QQ 群 `733421889` 群公告，加群免费。**
+
+> **为什么内测包要设密码？** 内测版还不够稳定，可能出现死机、录制中断等问题。我们通过群公告提供密码，方便大家在安装前了解已知问题。发现新风险时，我们也能及时在群里提醒大家、收集反馈。
+>
+> **公测开始后**，我们会在 [GitHub Releases](https://github.com/nanguoopxiao/a7c2-spectraforge/releases) 直接提供工具，届时无需加群，也无需解压密码。
 
 **[v0.11 更新预告](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.11-preview)**　修复 OG 防抖、放大对焦、对焦框显示及开机菜单偶发置灰问题。暂未提供 v0.11 安装包。
 

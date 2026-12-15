@@ -4,7 +4,11 @@
 
 # SpectraForge · In-camera video extensions for the Sony α7C II
 
-**[Download the v0.1 beta](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.1)** · This is the same installer previously shared in QQ group `733421889`. Select the asset ending in `B01-QQ.zip`. The pinned group announcement has the extraction password.
+**[Download the v0.1 closed beta](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.1)** · Select the asset ending in `B01-QQ.zip`. It’s the same installer previously shared in the group. **Join QQ group `733421889` for free and check the pinned announcement for the ZIP password.**
+
+> **Why is the ZIP password shared through QQ?** Bugs in the closed beta can cause the camera to freeze or stop recording. Sharing the password in the group gives testers a chance to review known issues before installing. We can also alert testers to new risks and collect feedback there.
+>
+> **When the public beta begins**, you’ll be able to download the tool directly from [GitHub Releases](https://github.com/nanguoopxiao/a7c2-spectraforge/releases) without joining a group or entering a ZIP password.
 
 **[v0.11 preview](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.11-preview)** · The upcoming update addresses Open Gate stabilization, focus magnification, missing focus frames and occasional greyed-out menus at startup. There is no v0.11 installer attached.
 
