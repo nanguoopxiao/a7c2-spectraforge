@@ -10,6 +10,8 @@
 
 **[Install or upgrade to v0.11](docs/install.en.md)** · The same tool supports a first installation on stock 2.01 and an upgrade from [v0.1 B01](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.1) once the installer verifies the installed files. If you already have v0.11 B02, you can skip this update.
 
+**[What’s new in v0.12](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.12-preview)** · The 13 changes include profile recall after a normal power cycle for three modes, autofocus fixes and differential upgrades. Release notes only. No v0.12 installer is attached.
+
 > **Why is the ZIP password shared through QQ?** Bugs in the closed beta can cause the camera to freeze or stop recording. Sharing the password in the group gives testers a chance to review known issues before installing. We can also alert testers to new risks and collect feedback there.
 >
 > **When the public beta begins**, you’ll be able to download the tool directly from [GitHub Releases](https://github.com/nanguoopxiao/a7c2-spectraforge/releases) without joining a group or entering a ZIP password.

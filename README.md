@@ -10,6 +10,8 @@
 
 **[首次安装或从 v0.1 升级](docs/install.md)**　原厂 2.01 可以直接初装。已安装本站 [v0.1 B01](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.1) 的机身可用同一工具升级，以版本检查结果为准。已装 v0.11 B02 无需重复刷入。
 
+**[v0.12 更新介绍](https://github.com/nanguoopxiao/a7c2-spectraforge/releases/tag/v0.12-preview)**　本次共 13 项改进，包括三种模式的开关机档位恢复、对焦修复和工具箱差分升级。暂不提供 v0.12 安装包。
+
 > **为什么内测包要设密码？** 内测版还不够稳定，可能出现死机、录制中断等问题。我们通过群公告提供密码，方便大家在安装前了解已知问题。发现新风险时，我们也能及时在群里提醒大家、收集反馈。
 >
 > **公测开始后**，我们会在 [GitHub Releases](https://github.com/nanguoopxiao/a7c2-spectraforge/releases) 直接提供工具，届时无需加群，也无需解压密码。
