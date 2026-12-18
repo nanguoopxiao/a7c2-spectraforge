@@ -46,6 +46,8 @@ v0.2 will offer **6 modes and 37 recording options** in total. Select PAL for th
 
 All seven 5.8K oversampled 4K50 settings have produced short clips across several development builds. Long recording sessions remain unverified. In 3.2K100p, one second of action plays for four seconds when conformed to 25p.
 
+[CMOS timing for 5.8K50 and 3.2K100 (in Chinese)](docs/notes/cmos-timing.md) covers line and frame timing, blanking and ADC precision, with a Python calculator.
+
 > **Beta notice**　This unofficial beta may freeze or behave unexpectedly, so [read the beta notes](docs/beta.md) and proceed at your own risk.
 
 ## Two ways to record UHD
