@@ -75,7 +75,13 @@ Maintained by [@nanguoopxiao](https://github.com/nanguoopxiao). This project has
 
 ## Support the project
 
-Each new recording mode takes hours of firmware analysis, debugging and test shoots. Your support helps cover AI token costs, hands-on testing and camera repairs.
+**We can shoot the same test clip over and over. You may only get one chance to capture a moment that matters to you.**
+
+It’s a thrill to see a new mode record its first clip. Most of the work comes afterward. Does the camera remember your settings when you turn it back on? When you switch from video to stills, does a half-press of the shutter still bring your subject into focus?
+
+We spend hours studying the firmware and debugging the code behind those everyday actions. After each fix, we pick up the camera and run through the whole sequence again. Testing experimental firmware on our own camera also means risking damage and costly repairs.
+
+If SpectraForge has helped you capture even one shot you’d never want to lose, all those test takes were worth it. Your support helps cover AI token costs for development, hands-on testing and camera repairs so we can keep improving SpectraForge.
 
 **The software is free. Donations are optional and have no effect on feature access.** Click a QR code to enlarge it.
 
